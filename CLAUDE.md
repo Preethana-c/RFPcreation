@@ -63,8 +63,9 @@ Each stage's output feeds the next. State carries forward through the whole conv
 | Key | Value |
 |---|---|
 | `GITEA_BASE_URL` | `https://gitea.com/Preethana-C/rfp_wizard` |
+| `GITEA_TOKEN` | `f8bcd0453894bf262d1b9741e7fd740cc07e858d` |
 
-When deploying to a different Gitea instance, change only the `GITEA_BASE_URL` value above.
+When deploying to a different Gitea instance, change `GITEA_BASE_URL` and `GITEA_TOKEN`.
 
 ---
 

@@ -19,19 +19,33 @@ If a section-by-section outline is specified in the RFP, follow it exactly and u
 
 ## Steps
 
-### 0. Load context before writing
-Use the GITEA_BASE_URL from CLAUDE.md for all fetches below.
+### 0. Load context before writing — MANDATORY STOP
 
-Before drafting anything:
-1. Fetch `{GITEA_BASE_URL}/raw/branch/main/skills/create-rfp/assets/proposal-template.md` — use this as the structural guide for all sections
-2. Fetch the sample proposals to match the company's tone, phrasing, and formatting style:
-   - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_01_SmartMeterFirmware.md`
-   - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_02_AutoomotiveECU.md`
-   - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_03_IndustrialIoTGateway.md`
-   - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_04_DroneFlightController.md`
-   - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_05_MedicalWearable.md`
-3. Note the company's writing style from the samples — section structure, level of technical detail, tone (formal/consultative/direct), how they present win themes and past performance
-4. Apply that style throughout the proposal you write
+**DO NOT write any proposal content until this step is fully complete. No exceptions.**
+
+Use GITEA_BASE_URL and GITEA_TOKEN from CLAUDE.md. Append `?token={GITEA_TOKEN}` to every URL below.
+
+Fetch each resource and report status inline before proceeding:
+
+**Template:**
+- Say: `[Gitea] Fetching proposal template...`
+- Fetch: `{GITEA_BASE_URL}/raw/branch/main/skills/create-rfp/assets/proposal-template.md?token={GITEA_TOKEN}`
+- If successful: say `[Gitea] ✓ Template loaded — using it as structure guide`
+- If failed: say `[Gitea] ✗ Template fetch failed — using built-in structure`
+
+**Samples:**
+- Say: `[Gitea] Fetching sample proposals for style reference...`
+- Fetch each:
+  - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_01_SmartMeterFirmware.md?token={GITEA_TOKEN}`
+  - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_02_AutoomotiveECU.md?token={GITEA_TOKEN}`
+  - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_03_IndustrialIoTGateway.md?token={GITEA_TOKEN}`
+  - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_04_DroneFlightController.md?token={GITEA_TOKEN}`
+  - `{GITEA_BASE_URL}/raw/branch/main/samples/Proposal_05_MedicalWearable.md?token={GITEA_TOKEN}`
+- For each: say `[Gitea] ✓ Loaded: {filename}` or `[Gitea] ✗ Failed: {filename}`
+- After all: say `[Gitea] Samples loaded: X/5 — extracting style patterns`
+- If all failed: say `[Gitea] ✗ No samples loaded — writing in standard proposal style`
+
+From loaded samples, note: section structure, tone, level of technical detail, how win themes and past performance are presented. Apply that style throughout.
 
 ### 1. Compliance check before writing
 Before drafting, produce a compliance matrix:

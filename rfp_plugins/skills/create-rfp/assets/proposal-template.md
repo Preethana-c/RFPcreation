@@ -1,0 +1,218 @@
+# Proposal Template
+
+Use this structure for all proposals. Section order must match this document unless the RFP specifies a different order — in that case, follow the RFP exactly.
+
+---
+
+## Cover Page
+
+**[Company Name]**
+Response to: [RFP Title]
+Issued by: [Issuing Organization]
+RFP Number: [Number]
+Submitted by: [Your Company Full Legal Name]
+Date: [Submission Date]
+Point of Contact: [Name] | [Email] | [Phone]
+
+---
+
+## Table of Contents
+
+*(auto-generated — list section numbers and page numbers)*
+
+---
+
+## Section 1 — Executive Summary
+
+**Page limit:** [from RFP, default 2 pages]
+
+Structure:
+1. Opening hook — one sentence on the client's core challenge
+2. Our solution — two sentences: what we will do and our primary differentiator
+3. Three win themes — one bullet per theme, each tied to an evaluation criterion
+4. Why us — two sentences on relevant past performance and unique capability
+5. Commitment — one sentence on value delivered to the client
+
+**Tone:** Confident and specific. No generic claims without evidence.
+
+---
+
+## Section 2 — Understanding of Requirements
+
+**Page limit:** [from RFP, default 2 pages]
+
+Demonstrate comprehension of the client's challenge.
+
+Structure:
+1. The problem as we understand it (restate without parroting the RFP)
+2. The underlying challenge the RFP is trying to solve
+3. Critical success factors — what must be true for this to succeed
+4. Constraints and context the client cares about
+
+---
+
+## Section 3 — Proposed Solution / Technical Approach
+
+**Page limit:** [from RFP, default 10–15 pages]
+
+Structure:
+1. Solution overview (1 paragraph)
+2. Methodology / approach — named framework applied to this specific contract
+3. Phase-by-phase breakdown (each phase: objective, activities, outputs)
+4. Deliverables mapping table
+5. Tools and technologies table
+6. Quality assurance approach
+7. Risk management table (top 5 risks)
+8. Win theme callout boxes (insert 3)
+
+---
+
+## Section 4 — Architecture / Technical Design
+
+*(Include only if RFP requires a separate architecture section)*
+
+Structure:
+1. Architecture overview (with diagram placeholder)
+2. Technology stack rationale
+3. Integration approach
+4. Security and compliance design
+5. Scalability and resilience
+
+```
+[FIGURE: Architecture diagram — insert here]
+```
+
+---
+
+## Section 5 — Project Plan
+
+**Page limit:** [from RFP, default 3–5 pages]
+
+Structure:
+1. Project phases and milestones table
+2. Gantt chart or timeline visualization placeholder
+3. Key decision points and gates
+4. Dependencies and constraints
+
+| Milestone | Phase | Target Date | Owner | Deliverable |
+|---|---|---|---|---|
+| Kickoff | 1 | TBD | PM | Kickoff deck |
+| [Next] | | | | |
+
+---
+
+## Section 6 — Management Approach
+
+**Page limit:** [from RFP, default 3–5 pages]
+
+Structure:
+1. Program management structure (org chart placeholder)
+2. Communication plan (cadence, format, escalation path)
+3. Quality management
+4. Transition / mobilization plan (30/60/90-day)
+5. Staffing plan summary
+
+```
+[FIGURE: Org chart — insert here]
+```
+
+---
+
+## Section 7 — Team Structure and Key Personnel
+
+**Page limit:** [from RFP, default 3–5 pages]
+
+For each key person:
+
+**[Name or Role Title]**
+- **Proposed role:** [Title]
+- **Relevant experience:** [2–3 sentences]
+- **Education / certifications:** [List]
+- **Why this person:** [1 sentence tying their background to the RFP's challenge]
+
+---
+
+## Section 8 — Past Performance
+
+**Page limit:** [from RFP, default 3–5 pages]
+
+For each citation (minimum 2, maximum 5):
+
+**[Project Name]**
+| Field | Value |
+|---|---|
+| Client | [Agency / Company] |
+| Contract value | $[X] |
+| Contract type | [FP / T&M / Cost-Plus] |
+| Period | [Start] – [End] |
+| Scope | [2 sentences] |
+| Relevance | [1 sentence — maps to this RFP how?] |
+| Outcome | [Measurable result] |
+
+---
+
+## Section 9 — Pricing / Cost Volume
+
+**Page limit:** [from RFP — pricing is often a separate file]
+
+Structure:
+1. Pricing narrative (150–250 words)
+2. Cost summary table
+3. Labor detail by WBS element (may be separate attachment)
+
+*Attach `pricing-template.md` data as a separate file if required by RFP.*
+
+---
+
+## Section 10 — Assumptions
+
+List all assumptions made in the proposal. Format:
+
+| # | Assumption | Impact | Stage |
+|---|---|---|---|
+| 1 | [text] | High / Med / Low | [stage] |
+
+---
+
+## Section 11 — Risks and Mitigations
+
+| Risk | Likelihood | Impact | Mitigation |
+|---|---|---|---|
+| [Risk 1] | L/M/H | L/M/H | [action] |
+
+---
+
+## Section 12 — Why Us
+
+**Page limit:** 1 page
+
+Three paragraphs:
+1. Unique technical capability relevant to this contract
+2. Relevant past performance and proven outcomes
+3. Team stability, culture, and commitment to this client
+
+---
+
+## Section 13 — Next Steps
+
+One short paragraph. Offer to:
+- Meet for a capabilities briefing
+- Answer questions before the Q&A deadline
+- Provide references or additional past performance
+
+Close with a specific action: "We welcome a call at [contact]'s convenience."
+
+---
+
+## Appendix A — Acronym List
+
+*(Generated by polish-proposal skill)*
+
+| Acronym | Full Form | First Use |
+|---|---|---|
+
+---
+
+## Appendix B — Required Certifications and Representations
+
+*(Attach required government forms, small business certifications, etc.)*

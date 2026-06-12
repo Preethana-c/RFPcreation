@@ -1,0 +1,57 @@
+{
+  "name": "rfp-wizard",
+  "version": "3.0.0",
+  "description": "Complete RFP proposal wizard — one plugin, one conversation, full proposal. Orchestrates 8 specialist skills from RFP analysis through polished submission.",
+  "skills_dir": "skills",
+  "templates_dir": "templates",
+  "samples_dir": "samples",
+  "entrySkill": "create-rfp",
+  "skills": [
+    {
+      "name": "create-rfp",
+      "description": "Orchestration wizard — drives all 8 stages conversationally",
+      "path": "skills/create-rfp/SKILL.md",
+      "entrypoint": true
+    },
+    {
+      "name": "analyze-rfp",
+      "description": "Stage 1 — parse RFP, extract requirements, deadlines, criteria, risks",
+      "path": "skills/analyze-rfp/SKILL.md"
+    },
+    {
+      "name": "bid-decision",
+      "description": "Stage 2 — go/no-bid scoring and recommendation",
+      "path": "skills/bid-decision/SKILL.md"
+    },
+    {
+      "name": "assign-team",
+      "description": "Stage 3 — team composition, RACI, reverse schedule",
+      "path": "skills/assign-team/SKILL.md"
+    },
+    {
+      "name": "design-solution",
+      "description": "Stage 4 — technical approach, WBS, win themes",
+      "path": "skills/design-solution/SKILL.md"
+    },
+    {
+      "name": "build-pricing",
+      "description": "Stage 5 — cost model, burden rates, pricing narrative",
+      "path": "skills/build-pricing/SKILL.md"
+    },
+    {
+      "name": "write-proposal",
+      "description": "Stage 6 — full proposal draft, all sections",
+      "path": "skills/write-proposal/SKILL.md"
+    },
+    {
+      "name": "review-proposal",
+      "description": "Stage 7 — compliance check, evaluator scoring, red-team findings",
+      "path": "skills/review-proposal/SKILL.md"
+    },
+    {
+      "name": "polish-proposal",
+      "description": "Stage 8 — tone, formatting, acronym list, submission checklist",
+      "path": "skills/polish-proposal/SKILL.md"
+    }
+  ]
+}

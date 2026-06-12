@@ -1,0 +1,29 @@
+name: Convert DOCX to Markdown
+on:
+  push:
+    paths:
+      - 'samples/*.docx'
+      - 'templates/*.docx'
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install pandoc
+        run: sudo apt-get install -y pandoc
+
+      - name: Convert DOCX to MD
+        run: |
+          for f in samples/*.docx templates/*.docx; do
+            [ -f "$f" ] && pandoc "$f" -o "${f%.docx}.md" && echo "Converted $f"
+          done
+
+      - name: Commit converted files
+        run: |
+          git config user.email "action@gitea.com"
+          git config user.name "Gitea Action"
+          git add samples/*.md templates/*.md 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "auto: convert docx to md"
+          git push

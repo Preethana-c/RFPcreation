@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "rfp-wizard",
+  "displayName": "RFP Proposal Wizard",
+  "version": "1.0.0",
+  "description": "Conversational proposal wizard. Paste an RFP and get guided through 8 stages — analysis, bid decision, team, solution, pricing, writing, review, and polish — to a complete submission-ready proposal.",
+  "author": {
+    "name": "Your Company"
+  },
+  "license": "MIT",
+  "keywords": ["rfp", "proposal", "sales", "bid", "wizard", "procurement"]
+}
